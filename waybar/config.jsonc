@@ -1,0 +1,47 @@
+{
+    "layer": "top",
+	"height": 30,
+    "spacing": 4, 
+
+    "modules-left": [
+		"mango/workspaces",
+		"mango/layout"
+	],
+
+    "modules-center": [
+		"mango/window"
+	],
+
+    "modules-right": [
+		"clock"
+	],
+
+
+	// === Module configuration ===
+
+	"mango/workspaces": {
+		"format": "{icon}",
+		"hide-empty": true,
+		"on-click": "activate",
+		"on-click-right": "toggle",
+		"overview-label": ""
+	},
+
+	"mango/layout": {
+    	"format": "[{symbol}]"
+	},
+
+	"mango/window": {
+		"format": "{title}",
+		"icon": true,
+		"icon-size": 18,
+		"max-length": 30
+	},
+
+    "clock": {
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+        "format": "{:%H:%M}",
+        "format-alt": "{:%d-%m-%Y}"
+    },
+}
+

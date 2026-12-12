@@ -1,0 +1,94 @@
+@define-color base00 #101010; 
+@define-color base01 #1d1c19;
+@define-color base02 #393836; 
+@define-color base03 #4a4947;
+@define-color base04 #727169; 
+@define-color base05 #dcd7ba;
+@define-color base06 #c8c093; 
+@define-color base07 #eeeeee;
+@define-color base08 #ff5d62; 
+@define-color base09 #ffa066;
+@define-color base0A #e6c384; 
+@define-color base0B #98bb6c;
+@define-color base0C #a3d4d5; 
+@define-color base0D #7fb4ca;
+@define-color base0E #957fb8; 
+@define-color base0F #003377;
+
+* {
+    font-family: Noto Sans, JetBrainsMono Nerd Font;
+    font-size: 17px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+	background: @base00;
+}
+
+.modules-left {
+    margin: 0;
+    padding: 0;
+}
+
+.modules-right {
+    padding: 0 5px;
+}
+
+#workspaces button {
+    background-color: @base00;
+    color: @base05;
+    padding: 0 8px;
+    margin: 0;
+}
+
+#workspaces button.empty {
+	color: @base02;
+}
+
+#workspaces button.active {
+	background-color: @base0F;
+	border-radius: 4px;
+    color: @base07;
+}
+
+#layout {
+    color: @base0A;
+	font-family: JetBrainsMono Nerd Font;
+	font-weight: bold;
+    padding: 0 5px;
+}
+
+#clock {
+    padding: 0 10px;
+	color: @base0D;
+    background-color: @base00;
+}
+/**/
+/* #battery { */
+/*     background-color: #ffffff; */
+/*     color: black; */
+/* } */
+/**/
+/* #battery.charging { */
+/*     color: white; */
+/*     background-color: #26A65B; */
+/* } */
+/**/
+/* @keyframes blink { */
+/*     to { */
+/*         background-color: #ffffff; */
+/*         color: black; */
+/*     } */
+/* } */
+/**/
+/* #battery.warning:not(.charging) { */
+/*     background: #f53c3c; */
+/*     color: white; */
+/*     animation-name: blink; */
+/*     animation-duration: 0.5s; */
+/*     animation-timing-function: steps(12); */
+/*     animation-iteration-count: infinite; */
+/*     animation-direction: alternate; */
+/* } */
